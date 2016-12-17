@@ -22,5 +22,5 @@ The table below provides reasonable starting points for most situations.  It is 
 |LR2 crossover|&lt;firstOrder timeDirection="Reverse" type="Allpass" f0="&lt;crossover frequency&gt;" /&gt;|
 |LR4 crossover|&lt;biquad timeDirection="Reverse" type="Allpass" f0="&lt;crossover frequency&gt;" q="0.7071" /&gt;|
 |LR6 crossover|&lt;biquad timeDirection="Reverse" type="Allpass" f0="&lt;crossover frequency&gt;" q="1.0" /&gt;<br />&lt;firstOrder timeDirection="Reverse" type="Allpass" f0="&lt;crossover frequency&gt;" /&gt;|
-|LR8 crossover|&lt;biquad timeDirection="Reverse" type="Allpass" f0="&lt;crossover frequency&gt;" q="TBD" /&gt;<br />&lt;biquad timeDirection="Reverse" type="Allpass" f0="&lt;crossover frequency&gt;" q="TBD" /&gt;
+|LR8 crossover|&lt;biquad timeDirection="Reverse" type="Allpass" f0="&lt;crossover frequency&gt;" q="0.54" /&gt;<br />&lt;biquad timeDirection="Reverse" type="Allpass" f0="&lt;crossover frequency&gt;" q="1.34" /&gt;
 |dipole|&lt;biquad timeDirection="Reverse" type="Allpass" f0="&lt;center of peaking filter&gt;" q="0.7071" /&gt;|
