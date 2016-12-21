@@ -12,13 +12,8 @@ Cross Time DSP implements conventional forward time IIR processing of music file
 Time reversed IIR implementations running in plugins have to reverse short blocks of music to keep playback latency reasonable.  This introduces distortion as the phase corrections result in popping at block boundaries.  The lower the frequency the worse the pops, the higher the THD, and the greater the amount of CPU and latency required to mitigate the problem.  As a result, such real time time reversed IIR implementations are often less attractive than long FIR.  Cross Time DSP instead performs offline time reversed IIR.  This allows a single reverse time pass over the entire file and avoids the difficulties with blocks.  Computationally, this is about three orders of magnitude faster as an IIR biquad is comparable to a six tap FIR filter.  In comparison, low frequency FIR filters often require around 6000 taps at 44.1kHz sample rates and 13,000 at 96kHz.
 
 # Features
-* forward and reverse time processing
-* full Bristow-Johnson biquad implementation, including allpass second order filters for phase linearizing pairs of biquads
-* allpass first order filters for phase linearizing single biquads
-* gain control for avoiding clipping from reversed time crest factor
-* read and write 16 and 24 bit .wav files
-* write FLAC files via flac.exe
-* read FLAC files via flac.exe and metaflac.exe
-* read MP3 files via lame.exe (metadata not supported as LAME doesn't offer a way to expose it)
+* forward IIR and time reversed IIR processing
+* 64 bit floating point processing by default
+* 32 bit fixed point with extended precision options
+* most common audio encodings supported
 * sync between input and output music libraries
-* 64 bit floating point processing by default with a 32 bit fixed point option (64 bit accumulator)
