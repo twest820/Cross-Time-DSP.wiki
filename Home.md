@@ -1,5 +1,5 @@
 # How it Works
-Cross Time DSP is a PowerShell module.  Unzip the [latest release](https://github.com/twest820/Cross-Time-DSP/releases) in your WindowsPowerShell\Modules folder so the files are in a WindowsPowerShell\Modules\CrossTimeDsp folder.  From PowerShell, do
+Cross Time DSP is a PowerShell module.  Unzip the [latest release](https://github.com/twest820/Cross-Time-DSP/releases) in a [folder listed in $env:PSModulePath](https://msdn.microsoft.com/en-us/library/dd878350.aspx) so the files are located in a WindowsPowerShell\Modules\CrossTimeDsp folder.  From PowerShell, do
 
     Import-Module CrossTimeDsp;
     Sync-Files -Config <path to configuration file> -Input <path to music files> -Output <desired location> -Verbose;
